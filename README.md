@@ -20,3 +20,5 @@ iFive Auto-Replant replants your crops for you. Break a fully grown plant and it
 - Does nothing in creative mode
 
 Server-side only. Install it on the server (or in singleplayer) and everyone can use it. Players joining a server don't need the mod, and vanilla clients work fine.
+
+# 🔒 PLEASE KEEP IN MIND THAT ITS NOT AN OPEN-SOURCE PROJECT, SO DON'T ASK FOR THE SOURCE-CODE
