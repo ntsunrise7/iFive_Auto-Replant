@@ -7,7 +7,7 @@ Break a fully grown crop and it replants itself. Works with wheat, carrots, pota
 - **Loader:** Forge
 - **Environment:** Client-side & server-side
 - **Development Status:** Continually developed
-- **Also available at:** Coming soon
+- **Also available at:** CurseForge
 ### ================================
 
 iFive Auto-Replant replants your crops for you. Break a fully grown plant and it goes right back into the ground at age 0, using one seed from the drops.
